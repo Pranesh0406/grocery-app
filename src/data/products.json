@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "name": "Fresh Organic Bananas",
+        "price": 1.50,
+        "category": "Fruits",
+        "rating": 4.5,
+        "image": "https://placehold.co/300x300/eab308/ffffff?text=Bananas"
+    },
+    {
+        "id": 2,
+        "name": "Red Apples (1kg)",
+        "price": 3.20,
+        "category": "Fruits",
+        "rating": 4.8,
+        "image": "https://placehold.co/300x300/ef4444/ffffff?text=Apples"
+    },
+    {
+        "id": 3,
+        "name": "Farm Fresh Milk (1L)",
+        "price": 1.20,
+        "category": "Dairy",
+        "rating": 4.7,
+        "image": "https://placehold.co/300x300/3b82f6/ffffff?text=Milk"
+    },
+    {
+        "id": 4,
+        "name": "Whole Wheat Bread",
+        "price": 2.50,
+        "category": "Bakery",
+        "rating": 4.3,
+        "image": "https://placehold.co/300x300/d97706/ffffff?text=Bread"
+    },
+    {
+        "id": 5,
+        "name": "Free Range Eggs (12pcs)",
+        "price": 4.50,
+        "category": "Dairy",
+        "rating": 4.9,
+        "image": "https://placehold.co/300x300/f59e0b/ffffff?text=Eggs"
+    },
+    {
+        "id": 6,
+        "name": "Organic Spinach",
+        "price": 2.00,
+        "category": "Vegetables",
+        "rating": 4.6,
+        "image": "https://placehold.co/300x300/22c55e/ffffff?text=Spinach"
+    },
+    {
+        "id": 7,
+        "name": "Tomatoes (1kg)",
+        "price": 2.80,
+        "category": "Vegetables",
+        "rating": 4.4,
+        "image": "https://placehold.co/300x300/ef4444/ffffff?text=Tomatoes"
+    },
+    {
+        "id": 8,
+        "name": "Orange Juice (1L)",
+        "price": 3.50,
+        "category": "Beverages",
+        "rating": 4.5,
+        "image": "https://placehold.co/300x300/f97316/ffffff?text=Orange+Juice"
+    },
+    {
+        "id": 9,
+        "name": "Potato Chips (Salted)",
+        "price": 1.80,
+        "category": "Snacks",
+        "rating": 4.2,
+        "image": "https://placehold.co/300x300/facc15/000000?text=Chips"
+    },
+    {
+        "id": 10,
+        "name": "Chocolate Bar",
+        "price": 1.50,
+        "category": "Snacks",
+        "rating": 4.8,
+        "image": "https://placehold.co/300x300/78350f/ffffff?text=Chocolate"
+    },
+    {
+        "id": 11,
+        "name": "Green Tea Bags",
+        "price": 4.00,
+        "category": "Beverages",
+        "rating": 4.6,
+        "image": "https://placehold.co/300x300/10b981/ffffff?text=Green+Tea"
+    },
+    {
+        "id": 12,
+        "name": "Cheddar Cheese",
+        "price": 5.00,
+        "category": "Dairy",
+        "rating": 4.7,
+        "image": "https://placehold.co/300x300/fbbf24/000000?text=Cheese"
+    }
+]
